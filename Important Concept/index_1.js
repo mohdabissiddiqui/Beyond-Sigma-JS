@@ -118,3 +118,33 @@
 // let callBack = () => {
 
 // };
+
+// Retry of Problem 2
+
+// let students = [
+//   { name: "Abis", marks: 80 },
+//   { name: "Sara", marks: 95 },
+// ];
+
+// function updateStudents(students, formatter) {
+//   let newList = [];
+//   for (let i = 0; i < students.length; i++) {
+//     newList.push(formatter(students[i]));
+//   }
+//   return newList;
+// }
+
+// let callBack = (obj) => {
+//   let { marks } = obj;
+//   let newObj = { ...obj };
+//   if (marks >= 40) {
+//     newObj.passed = true;
+//   } else {
+//     newObj.passed = false;
+//   }
+//   return newObj;
+// };
+
+// let res = updateStudents(students, callBack);
+// console.log(res);
+// console.log(students);
